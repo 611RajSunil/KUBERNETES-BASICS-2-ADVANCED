@@ -1,4 +1,4 @@
-# Day 1: Docker Fundamentals for Kubernetes | CKA Certification Course 2025
+# Day 1: Docker Fundamentals for Kubernetes 
 
 ---
 
